@@ -1,91 +1,102 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Services - SkyFly</title>
-
-<style>
-body{
-font-family:Arial;
-margin:0;
-}
-
-nav{
-background:#002244;
-padding:15px;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:15px;
-font-size:18px;
-}
-
-.service{
-padding:30px;
-text-align:center;
-}
-
-img{
-width:300px;
-border-radius:10px;
-}
-</style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service - SkyFly</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <header>
+    <div class="container">
+      <a class="nav-brand" href="index.html">SkyFly</a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="service.html">Service</a>
+        <a class="nav-link" href="news.html">News</a>
+        <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="service.html">Service</a>
-<a href="news.html">News</a>
-<a href="login.html">Login</a>
-<a href="contact.html">Contact</a>
-</nav>
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="text-center">SkyFly provides safe, comfortable, and affordable flights with flexible booking options—whether you travel for business or leisure.</p>
 
-<div class="service">
-<h2>Flight Booking</h2>
-<p>Book flights easily online.</p>
-<div class="service">
-  <h2>Reservation</h2>
-  <img src="./avion.jpg" alt="Reservation">
-  <p>Reserve your flight now!</p>
-  
-  <form action="reservation.html" method="post">
-    <label for="name">Name:</label><br>
-    <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
-    
-    <label for="email">Email:</label><br>
-    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
-    
-    <label for="from">From:</label><br>
-    <input type="text" id="from" name="from" placeholder="Departure city" required><br><br>
-    
-    <label for="to">To:</label><br>
-    <input type="text" id="to" name="to" placeholder="Destination city" required><br><br>
-    
-    <label for="date">Date:</label><br>
-    <input type="date" id="date" name="date" required><br><br>
-    
-    <input type="submit" value="Reserve Flight" style="padding:10px 20px; background:#002244; color:white; border:none; border-radius:5px; cursor:pointer;">
-  </form>
-</div>
-</div>
+        <div class="grid">
+          <div class="card">
+            <img src="./avion.jpg" alt="Booking" />
+            <div class="card-body">
+              <h3>Flight Booking</h3>
+              <p>Search available flights and reserve seats in just a few clicks.</p>
+            </div>
+          </div>
 
-<div class="service">
-<h2>Business Class</h2>
-<img src="./WhatsApp Image 2026-03-06 at 09.09.52.jpeg">
-<p>Luxury travel experience.</p>
-</div>
+          <div class="card">
+            <img src="./WhatsApp Image 2026-03-06 at 09.09.52.jpeg" alt="Business Class" />
+            <div class="card-body">
+              <h3>Business Class</h3>
+              <p>Experience comfort with premium seating and elevated service.</p>
+            </div>
+          </div>
 
-<div class="service">
-<h2>International Flights</h2>
-<img src="./WhatsApp Image 2026-03-06 at 09.09.52 (1).jpeg">
-<p>Travel anywhere in the world.</p>
-</div>
+          <div class="card">
+            <img src="./WhatsApp Image 2026-03-06 at 09.19.30 (1).jpeg" alt="International" />
+            <div class="card-body">
+              <h3>International Routes</h3>
+              <p>We fly to major cities around the world. Explore global connections.</p>
+            </div>
+          </div>
+        </div>
 
+        <div class="section mt-2">
+          <h2 class="section-title">Reserve a Flight</h2>
+          <div class="form-card">
+            <form action="reservation.html" method="get">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input required id="name" name="name" type="text" placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input required id="email" name="email" type="email" placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="from">From</label>
+                <input required id="from" name="from" type="text" placeholder="Departure city" />
+              </div>
+              <div class="form-group">
+                <label for="to">To</label>
+                <input required id="to" name="to" type="text" placeholder="Destination city" />
+              </div>
+              <div class="form-group">
+                <label for="date">Departure date</label>
+                <input required id="date" name="date" type="date" />
+              </div>
+              <button class="btn btn-primary" type="submit">Reserve Flight</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">SkyFly Airlines</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="service.html">Service</a>
+        <a href="news.html">News</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
+    </div>
+  </footer>
 </body>
 </html>
 

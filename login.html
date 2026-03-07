@@ -1,98 +1,60 @@
-```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Login - SkyFly</title>
-
-<style>
-
-body{
-margin:0;
-font-family:Arial, sans-serif;
-background:#f4f4f4;
-}
-
-/* NAV STYLE */
-
-nav{
-background:#002244;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:20px;
-font-size:18px;
-font-weight:bold;
-padding:8px 15px;
-border-radius:5px;
-}
-
-nav a:hover{
-background:yellow;
-color:#002244;
-}
-
-/* LOGIN FORM */
-
-h2{
-text-align:center;
-margin-top:40px;
-}
-
-form{
-width:300px;
-margin:auto;
-background:white;
-padding:25px;
-border-radius:10px;
-box-shadow:0px 0px 10px rgba(0,0,0,0.2);
-}
-
-input{
-width:100%;
-padding:10px;
-margin:10px 0;
-}
-
-button{
-width:100%;
-padding:10px;
-background:#002244;
-color:white;
-border:none;
-font-size:16px;
-cursor:pointer;
-}
-
-button:hover{
-background:#0044aa;
-}
-
-</style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - SkyFly</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <header>
+    <div class="container">
+      <a class="nav-brand" href="index.html">SkyFly</a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="service.html">Service</a>
+        <a class="nav-link" href="news.html">News</a>
+        <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="service.html">Service</a>
-<a href="news.html">News</a>
-<a href="login.html">Login</a>
-<a href="contact.html">Contact</a>
-</nav>
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Login</h2>
+        <p class="text-center">Access your booking history, manage flights, and save your preferences.</p>
 
-<h2>Login</h2>
+        <div class="form-card">
+          <form onsubmit="event.preventDefault(); alert('Login functionality is coming soon.');">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="••••••••" required />
+            </div>
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<form>
-<input type="email" placeholder="Enter your email">
-<input type="password" placeholder="Enter your password">
-<button>Login</button>
-</form>
-
+  <footer>
+    <div class="container">
+      <div class="footer-brand">SkyFly Airlines</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="service.html">Service</a>
+        <a href="news.html">News</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
+    </div>
+  </footer>
 </body>
 </html>
-```
