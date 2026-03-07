@@ -1,0 +1,155 @@
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f4f4;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#002244;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* HOME IMAGE */
+
+.hero{
+height:400px;
+background-image:url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+}
+
+/* SERVICES */
+
+.service{
+padding:40px;
+text-align:center;
+}
+
+.service img{
+width:300px;
+border-radius:10px;
+margin-top:15px;
+}
+
+/* NEWS */
+
+.news{
+padding:40px;
+text-align:center;
+}
+
+/* LOGIN */
+
+form{
+width:300px;
+margin:auto;
+padding:30px;
+background:white;
+border-radius:10px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#002244;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#0044aa;
+}
+.contact{
+padding:40px;
+text-align:center;
+}
+
+textarea{
+width:100%;
+height:100px;
+margin:10px 0;
+padding:10px;
+}
+/* Sections */
+
+section{
+text-align:center;
+padding:40px;
+}
+
+/* Titres */
+
+section h2{
+color:#002244;
+margin-bottom:20px;
+font-size:28px;
+}
+
+/* Sections */
+
+section{
+text-align:center;
+padding:40px;
+}
+
+/* Titres des sections */
+
+section h2{
+color:#002244;
+margin-bottom:20px;
+font-size:28px;
+}
+
+/* Conteneur des images : Flexbox horizontal aligné */
+
+.images-container{
+display:flex;
+justify-content:center; /* centrer horizontalement */
+align-items:flex-start; /* alignement vertical au top */
+gap:20px; /* espace entre images */
+flex-wrap:wrap; /* passer à la ligne si écran trop petit */
+}
+
+/* Style des images */
+
+.images-container img{
+width:300px; /* largeur uniforme */
+height:200px; /* hauteur uniforme */
+object-fit:cover; /* coupe l'image pour remplir */
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:transform 0.4s, box-shadow 0.4s;
+}
+
+.images-container img:hover{
+transform:scale(1.08);
+box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}

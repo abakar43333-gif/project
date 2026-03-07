@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services - SkyFly</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+}
+
+nav{
+background:#002244;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+.service{
+padding:30px;
+text-align:center;
+}
+
+img{
+width:300px;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="service.html">Service</a>
+<a href="news.html">News</a>
+<a href="login.html">Login</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="service">
+<h2>Flight Booking</h2>
+<p>Book flights easily online.</p>
+<div class="service">
+  <h2>Reservation</h2>
+  <img src="./avion.jpg" alt="Reservation">
+  <p>Reserve your flight now!</p>
+  
+  <form action="reservation.html" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+    
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+    
+    <label for="from">From:</label><br>
+    <input type="text" id="from" name="from" placeholder="Departure city" required><br><br>
+    
+    <label for="to">To:</label><br>
+    <input type="text" id="to" name="to" placeholder="Destination city" required><br><br>
+    
+    <label for="date">Date:</label><br>
+    <input type="date" id="date" name="date" required><br><br>
+    
+    <input type="submit" value="Reserve Flight" style="padding:10px 20px; background:#002244; color:white; border:none; border-radius:5px; cursor:pointer;">
+  </form>
+</div>
+</div>
+
+<div class="service">
+<h2>Business Class</h2>
+<img src="./WhatsApp Image 2026-03-06 at 09.09.52.jpeg">
+<p>Luxury travel experience.</p>
+</div>
+
+<div class="service">
+<h2>International Flights</h2>
+<img src="./WhatsApp Image 2026-03-06 at 09.09.52 (1).jpeg">
+<p>Travel anywhere in the world.</p>
+</div>
+
+</body>
+</html>
+
