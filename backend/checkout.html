@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | SkyFly Airlines</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <header>
+        <a href="flights.html">✈ SkyFly Airlines</a>
+        <a href="../index.html">Home</a>
+        <a href="../my-reservations.html">My Reservations</a>
+    </header>
+
+    <main class="checkout-container">
+        <h1>Booking Summary</h1>
+        <p>Please review your booking details.</p>
+
+        <section id="flightSummary"></section>
+        <section id="passengerSummary"></section>
+
+        <h2>Payment</h2>
+        <p class="notice">Test mode: bookings are created in the Duffel sandbox and no real card is charged.</p>
+
+        <button id="confirmButton" type="button">
+            Confirm Booking
+        </button>
+
+        <p id="checkoutStatus" role="status"></p>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../supabase-config.js"></script>
+    <script src="config.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

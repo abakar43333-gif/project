@@ -10,13 +10,18 @@
   <header>
     <div class="container">
       <a class="nav-brand" href="index.html">SkyFly</a>
-      <nav class="nav-links">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="service.html">Service</a>
-        <a class="nav-link" href="news.html">News</a>
-        <a class="nav-link" href="login.html">Login</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-      </nav>
+      
+<nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+
     </div>
   </header>
 
@@ -38,7 +43,8 @@
           <div class="card">
             <div class="card-body">
               <h3>Send us a message</h3>
-              <form onsubmit="event.preventDefault(); alert('Message sent! (Demo only)');">
+              <p id="contactStatus" role="status"></p>
+              <form id="contactForm">
                 <div class="form-group">
                   <label for="name">Name</label>
                   <input id="name" name="name" type="text" placeholder="Your name" required />
@@ -66,12 +72,16 @@
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="service.html">Service</a>
-        <a href="news.html">News</a>
+      <a href="backend/flights.html">Book a Flight</a>
+        <a href="News.html">News</a>
         <a href="login.html">Login</a>
         <a href="contact.html">Contact</a>
       </div>
       <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
     </div>
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>

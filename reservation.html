@@ -1,78 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reservation Confirmation - SkyFly</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=backend/flights.html">
+  <title>Redirecting... | SkyFly Airlines</title>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <a class="nav-brand" href="index.html">SkyFly</a>
-      <nav class="nav-links">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="service.html">Service</a>
-        <a class="nav-link" href="news.html">News</a>
-        <a class="nav-link" href="login.html">Login</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">Reservation Confirmed</h2>
-        <div class="card">
-          <div class="card-body" id="reservationDetails">
-            <p>Thank you for booking with SkyFly! Your reservation details will appear here.</p>
-          </div>
-        </div>
-        <p class="text-center mt-1"><a class="btn btn-secondary" href="service.html">Make another reservation</a></p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-brand">SkyFly Airlines</div>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="service.html">Service</a>
-        <a href="news.html">News</a>
-        <a href="login.html">Login</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
-    </div>
-  </footer>
-
-  <script>
-    const params = new URLSearchParams(window.location.search);
-    const name = params.get('name');
-    const from = params.get('from');
-    const to = params.get('to');
-    const date = params.get('date');
-
-    const container = document.getElementById('reservationDetails');
-
-    if (name && from && to && date) {
-      container.innerHTML = `
-        <p>Hi <strong>${name}</strong>, your reservation is confirmed!</p>
-        <ul>
-          <li><strong>From:</strong> ${from}</li>
-          <li><strong>To:</strong> ${to}</li>
-          <li><strong>Date:</strong> ${new Date(date).toLocaleDateString()}</li>
-        </ul>
-        <p>We look forward to flying with you.</p>
-      `;
-    } else {
-      container.innerHTML = `
-        <p>It looks like your reservation details were not provided.</p>
-        <p>Please return to the service page and try again.</p>
-      `;
-    }
-  </script>
+  <p>Redirecting to flight search... <a href="backend/flights.html">Click here if nothing happens</a>.</p>
+  <script>window.location.replace("backend/flights.html");</script>
 </body>
 </html>

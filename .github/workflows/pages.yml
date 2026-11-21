@@ -20,5 +20,6 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./
           publish_branch: gh-pages
+          exclude_assets: '.github,*.sql,package.json,package-lock.json,backend/server.js,backend/airports-data.js,backend/package.json,backend/package-lock.json,backend/.env.example'
           user_name: github-actions[bot]
           user_email: github-actions[bot]@users.noreply.github.com

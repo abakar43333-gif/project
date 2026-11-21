@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #172b4d;
+}
+
+header {
+    background: #082653;
+    padding: 22px 7%;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.checkout-container {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+h1 {
+    color: #082653;
+    margin-bottom: 10px;
+}
+
+.checkout-container > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+#flightSummary,
+#passengerSummary {
+    background: #edf4ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+h2 {
+    margin: 25px 0 15px;
+}
+
+.notice {
+    padding: 15px;
+    background: #fff4db;
+    border-radius: 8px;
+    color: #805b00;
+    line-height: 1.5;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #0755c9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #063f96;
+}
+
+#checkoutStatus {
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .checkout-container {
+        margin: 20px;
+        padding: 22px;
+    }
+}

@@ -10,13 +10,18 @@
   <header>
     <div class="container">
       <a class="nav-brand" href="index.html">SkyFly</a>
-      <nav class="nav-links">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="service.html">Service</a>
-        <a class="nav-link" href="news.html">News</a>
-        <a class="nav-link" href="login.html">Login</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-      </nav>
+      
+<nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+
     </div>
   </header>
 
@@ -24,32 +29,15 @@
     <section class="section">
       <div class="container">
         <h2 class="section-title">Latest News</h2>
-        <p class="text-center">Stay updated with the latest announcements from SkyFly.</p>
+        <p class="text-center">Stay updated with the latest aviation news.</p>
 
-        <div class="grid">
-          <div class="card">
-            <img src="./WhatsApp Image 2026-03-06 at 09.19.30 (2).jpeg" alt="Europe flights" />
-            <div class="card-body">
-              <h3>New Europe Flights</h3>
-              <p>SkyFly Airlines launches new direct flights to Europe starting this summer.</p>
-            </div>
-          </div>
+        
 
-          <div class="card">
-            <img src="./WhatsApp Image 2026-03-06 at 09.19.30 (1).jpeg" alt="Business class" />
-            <div class="card-body">
-              <h3>Business Class Upgrade</h3>
-              <p>Our business class now offers more comfort, better meals, and luxury seats.</p>
-            </div>
-          </div>
+<div id="newsStatus" class="text-center" role="status">
+  Loading the latest aviation news...
+</div>
 
-          <div class="card">
-            <img src="./WhatsApp Image 2026-03-06 at 09.19.30.jpeg" alt="Airport lounge" />
-            <div class="card-body">
-              <h3>New Airport Lounge</h3>
-              <p>SkyFly opens a premium lounge for passengers at major international airports.</p>
-            </div>
-          </div>
+<div id="newsFeed" class="grid"></div>
         </div>
       </div>
     </section>
@@ -61,12 +49,14 @@
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="service.html">Service</a>
-        <a href="news.html">News</a>
+      <a href="backend/flights.html">Book a Flight</a>
+        <a href="News.html">News</a>
         <a href="login.html">Login</a>
         <a href="contact.html">Contact</a>
       </div>
       <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
     </div>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>

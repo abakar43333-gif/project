@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyFly Airlines - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SkyFly Airlines — Admin Dashboard</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="my-reservations.html">My Reservations</a>
+            <a href="my-profile.html">My Profile</a>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+        <h2>Administration</h2>
+        <p id="adminStatus">Checking administrator access...</p>
+
+        <section id="adminContent" hidden>
+            <h3>All Reservations</h3>
+            <div id="adminReservations">Loading reservations...</div>
+
+            <h3>Contact Messages</h3>
+            <div id="adminMessages">Loading messages...</div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
