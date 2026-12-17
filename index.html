@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyFly Airlines</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="nav-brand" href="index.html">SkyFly</a>
+<nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Welcome to SkyFly Airlines</h1>
+        <p>Fast, safe, and comfortable travel around the world.</p>
+        <p><a class="btn btn-primary" href="#homeSearchForm">Book a Flight</a></p>
+      </div>
+    </section>
+
+    <section class="section search-section">
+      <div class="container">
+        <div id="welcomeBlock" class="welcome-block" hidden>
+          <p><strong id="welcomeName"></strong></p>
+          <p>
+            <a class="btn btn-secondary" href="my-profile.html">My Profile</a>
+            <a class="btn btn-secondary" href="my-reservations.html">My Reservations</a>
+          </p>
+          <p id="nextTrip"></p>
+        </div>
+
+        <h2 class="section-title">Find Your Flight</h2>
+        <form id="homeSearchForm" class="home-search">
+          <div><label for="homeOrigin">From</label>
+            <input type="text" id="homeOrigin" placeholder="City or airport" required></div>
+          <div><label for="homeDestination">To</label>
+            <input type="text" id="homeDestination" placeholder="City or airport" required></div>
+          <div><label for="homeDate">Departure</label>
+            <input type="date" id="homeDate" required></div>
+          <div><label for="homePassengers">Passengers</label>
+            <input type="number" id="homePassengers" min="1" max="9" value="1" required></div>
+          <button type="submit" class="btn btn-primary">Search Flights</button>
+        </form>
+        <p id="homeSearchError" class="home-error" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Explore Our Highlights</h2>
+        <div class="grid">
+          <div class="card">
+            <img src="./destination.jpeg" alt="Destination" />
+            <div class="card-body">
+              <h3>Top Destinations</h3>
+              <p>Discover amazing places and new cultures with our curated routes.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./interior.jpeg" alt="Airplane interior" />
+            <div class="card-body">
+              <h3>Comfortable Interiors</h3>
+              <p>Enjoy a modern cabin experience with spacious seating and premium service.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./personne.jpeg" alt="Crew" />
+            <div class="card-body">
+              <h3>Professional Crew</h3>
+              <p>Our team is trained to provide the friendliest and safest travel experience.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./passengers.jpeg" alt="Passengers" />
+            <div class="card-body">
+              <h3>Passenger Comfort</h3>
+              <p>Relax in a climate-controlled cabin with entertainment and refreshments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">SkyFly Airlines</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="service.html">Service</a>
+      <a href="backend/flights.html">Book a Flight</a>
+        <a class="nav-link" href="my-reservations.html">My Reservations</a>
+        <a href="News.html">News</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js" defer></script>
+  <script src="backend/config.js"></script>
+  <script src="home.js" defer></script>
+  <script src="backend/airports.js" defer></script>
+</body>
+</html>

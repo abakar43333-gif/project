@@ -1,0 +1,18 @@
+# Blueprint Render : héberge le backend SkyFly (dossier backend/)
+services:
+  - type: web
+    name: skyfly-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: DUFFEL_ACCESS_TOKEN
+        sync: false            # à saisir dans Render (jamais dans le code)
+      - key: ALLOWED_ORIGINS
+        value: https://abakar43333-gif.github.io
+      - key: SUPABASE_URL
+        value: https://oyovashlvzlgxqimhyls.supabase.co
+      - key: SUPABASE_ANON_KEY
+        sync: false            # la clé publique (publishable) de supabase-config.js

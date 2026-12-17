@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reservations - SkyFly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="nav-brand" href="index.html">SkyFly</a>
+      <nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">My Reservations</h2>
+        <p class="text-center">
+          View your flight reservations and their current status.
+        </p>
+
+        <p id="reservationsStatus" class="text-center" role="status">
+          Loading your reservations...
+        </p>
+
+        <div id="myReservations" class="grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">SkyFly Airlines</div>
+      <div class="footer-note">
+        &copy; 2026 SkyFly Airlines. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

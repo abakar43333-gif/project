@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - SkyFly</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="nav-brand" href="index.html">SkyFly</a>
+<nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="form-card">
+          <form id="authForm" data-auth-form>
+            <h2 class="auth-title" id="authTitle">Sign in</h2>
+            <p class="auth-description" id="authDescription">Use your SkyFly account to continue.</p>
+            <div class="auth-tabs" role="tablist" aria-label="Account access">
+              <button class="auth-tab" id="signInTab" type="button" role="tab" aria-selected="true" data-auth-mode-choice="login">Sign in</button>
+              <button class="auth-tab" id="signUpTab" type="button" role="tab" aria-selected="false" data-auth-mode-choice="signup">Create account</button>
+            </div>
+            <div class="form-group" id="nameGroup" hidden>
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Your full name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+            </div>
+            <div class="form-group" id="passwordGroup">
+              <label for="password">Password</label>
+              <div class="password-field">
+                <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required />
+                <button class="password-toggle" type="button" data-toggle-password="password" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="form-group" id="confirmPasswordGroup" hidden>
+              <label for="confirmPassword">Confirm password</label>
+              <div class="password-field">
+                <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Repeat your password" autocomplete="new-password" />
+                <button class="password-toggle" type="button" data-toggle-password="confirmPassword" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="auth-actions">
+              <button class="btn btn-primary" id="authSubmit" type="submit">Sign in</button>
+              <button class="auth-link" id="forgotPassword" type="button" data-auth-mode-choice="reset">Forgot password?</button>
+              <button class="auth-link" id="backToSignIn" type="button" data-auth-mode-choice="login" hidden>Back to sign in</button>
+            </div>
+            <p class="form-status" id="authStatus" role="status" aria-live="polite"></p>
+          </form>
+          <div id="authSession" hidden>
+            <p>Signed in as <strong id="authUser"></strong></p>
+            <button class="btn btn-secondary" type="button" data-auth-action="logout">Sign out</button>
+            <p class="form-status" id="sessionStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">SkyFly Airlines</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="service.html">Service</a>
+      <a href="backend/flights.html">Book a Flight</a>
+        <a href="my-reservations.html">My Reservations</a>
+        <a href="News.html">News</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-note">&copy; 2026 SkyFly Airlines. Tous droits réservés.</div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

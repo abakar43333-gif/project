@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - SkyFly Airlines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="service.html">Service</a>
+      <a class="nav-link" href="backend/flights.html">Book a Flight</a>
+    <a class="nav-link" href="my-reservations.html">My Reservations</a>
+    <a class="nav-link" href="my-profile.html">My Profile</a>
+    <a class="nav-link" href="News.html">News</a>
+    <a class="nav-link" href="login.html">Login</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+</nav>
+    </header>
+
+    <main class="container">
+        <h1>My Profile</h1>
+        <p id="profileStatus" role="status">Loading your profile...</p>
+
+        <section class="card">
+            <div class="card-body">
+                <p><strong>Full Name:</strong> <span id="profileName">-</span></p>
+                <p><strong>Email:</strong> <span id="profileEmail">-</span></p>
+                <p><strong>Member Since:</strong> <span id="profileDate">-</span></p>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="card-body">
+                <h2>My Latest Reservations</h2>
+                <div id="recentReservations">Loading...</div>
+                <p><a href="my-reservations.html">View all reservations</a></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js" defer></script>
+    <script src="home.js" defer></script>
+
+</body>
+</html>

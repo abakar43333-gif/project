@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Flight | SkyFly Airlines</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <header>
+        <a href="flights.html">✈ SkyFly Airlines</a>
+        <a href="../index.html">Home</a>
+        <a href="../my-reservations.html">My Reservations</a>
+    </header>
+
+    <main class="booking-container">
+        <h1>Complete Your Booking</h1>
+        <p>Enter the details of every passenger exactly as on their passport.</p>
+
+        <section id="selectedFlight" class="flight-summary"></section>
+
+        <form id="bookingForm">
+            <div id="passengerForms"></div>
+            <p id="bookingError" class="error-text" role="alert"></p>
+            <button type="submit">Continue to Checkout</button>
+        </form>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>

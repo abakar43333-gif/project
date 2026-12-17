@@ -1,0 +1,546 @@
+/* ---------------------------------------------
+   SkyFly Airlines - Global Styles
+   --------------------------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #111;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------------------------------------------
+   Header & Navigation
+   --------------------------------------------- */
+
+header {
+  background: #002244;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 0;
+}
+
+.nav-brand {
+  color: #ffcc00;
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  color: white;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background: rgba(255, 204, 0, 0.2);
+}
+
+/* ---------------------------------------------
+   Hero
+   --------------------------------------------- */
+
+.hero {
+  min-height: 420px;
+  background: url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  margin: 0;
+  letter-spacing: 0.05em;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  max-width: 640px;
+}
+
+/* ---------------------------------------------
+   Sections
+   --------------------------------------------- */
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  text-align: center;
+  color: #002244;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-body h3 {
+  margin: 0 0 0.75rem;
+  color: #002244;
+}
+
+.card-body p {
+  margin: 0 0 1.25rem;
+}
+
+/* ---------------------------------------------
+   Buttons
+   --------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid transparent;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #002244;
+  color: white;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary {
+  background: rgba(0, 34, 68, 0.08);
+  color: #002244;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background: rgba(0, 34, 68, 0.12);
+}
+
+/* ---------------------------------------------
+   Forms
+   --------------------------------------------- */
+
+.form-card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.auth-title {
+  margin: 0;
+  color: #002244;
+  font-size: 1.7rem;
+}
+
+.auth-description {
+  margin: 0.35rem 0 1.5rem;
+  color: #4b5563;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  background: #f1f4f7;
+}
+
+.auth-tab {
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: #344054;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-tab[aria-selected="true"] {
+  background: white;
+  color: #002244;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 4.5rem;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0.85rem;
+  transform: translateY(-50%);
+  border: 0;
+  background: none;
+  color: #002244;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#authForm [hidden],
+#authSession[hidden] {
+  display: none !important;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-status {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #ffcc00;
+  background: rgba(255, 204, 0, 0.12);
+  color: #002244;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status[data-kind="error"] {
+  border-left-color: #b42318;
+  background: rgba(180, 35, 24, 0.08);
+}
+
+.auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.auth-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #002244;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #112;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #002244;
+  box-shadow: 0 0 0 3px rgba(0, 34, 68, 0.12);
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* ---------------------------------------------
+   Footer
+   --------------------------------------------- */
+
+footer {
+  background: #002244;
+  color: white;
+  padding: 2.25rem 1rem;
+}
+
+footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.footer-brand {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-links a:hover {
+  color: #ffcc00;
+}
+
+.footer-note {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* Utilities */
+
+.text-center {
+  text-align: center;
+}
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.mb-1 {
+  margin-bottom: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 2rem;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+  }
+}
+
+/* SkyFly aviation news images */
+.news-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+#newsFeed .card {
+  overflow: hidden;
+}
+
+#newsFeed .card-body {
+  padding: 18px;
+}
+
+#newsFeed .card-body h3 {
+  margin-top: 0;
+  line-height: 1.4;
+}
+
+#newsFeed .card-body a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* SkyFly - Improved aviation news cards */
+#newsFeed {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+#newsFeed .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#newsFeed .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.13);
+}
+
+#newsFeed .news-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+#newsFeed .card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 18px;
+}
+
+#newsFeed .card-body h3 {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+#newsFeed .card-body p {
+  color: #687386;
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+#newsFeed .card-body a {
+  display: inline-block;
+  margin-top: auto;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #0756a5;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+#newsFeed .card-body a:hover {
+  background: #063d78;
+}
+
+@media (max-width: 1000px) {
+  #newsFeed {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  #newsFeed {
+    grid-template-columns: 1fr;
+  }
+
+  #newsFeed .news-image {
+    height: 220px;
+  }
+}
+
+
+/* Home search + welcome */
+.home-search { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: center; }
+.home-search div { display: flex; flex-direction: column; gap: 4px; text-align: left; }
+.home-error { color: #c0392b; text-align: center; min-height: 1.2em; }
+.welcome-block { text-align: center; margin-bottom: 24px; padding: 16px; border-radius: 8px; background: rgba(0,0,0,0.04); }
+.recent-list { list-style: none; padding: 0; margin: 0 0 12px; }
+.recent-list li { padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.1); }
